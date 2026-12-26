@@ -19,55 +19,59 @@
   ],
   "hidden": [],
   "hero": {
-    "greeting": "Hey, I'm ",
+    "greeting": "Hi, I'm ",
     "name": "moneroism",
-    "subtitle": "I'm a linux developer and privacy enthusiast, i build tools to help people stay private.",
+    "subtitle": "Free-software developer. I build small, auditable Linux systems and privacy-respecting tools that do only what they are asked to do.",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
       {
         "icon": "location_on",
-        "label": "UK"
+        "label": "Linux"
       },
       {
         "icon": "code",
-        "label": "Posix · C"
+        "label": "C · POSIX · Python"
       },
       {
         "icon": "brand:tiktok",
-        "label": "@ciglinux"
+        "label": "tiktok / @ciglinux"
       },
       {
         "icon": "brand:telegram",
-        "label": "@ciglinux"
+        "label": "telegram / @ciglinux"
       }
     ]
   },
   "about": {
-    "title": "About me",
+    "title": "Principles",
     "items": [
       {
-        "icon": "person",
-        "label": "Developer"
+        "icon": "verified",
+        "label": "Free software over lock-in"
       },
       {
-        "icon": "code",
-        "label": "Mostly linux"
+        "icon": "shield",
+        "label": "Minimal surfaces, hardened defaults"
       },
       {
-        "icon": "bolt",
-        "label": "Love minimalism & tiny code"
+        "icon": "fingerprint",
+        "label": "Privacy by omission"
+      },
+      {
+        "icon": "inventory",
+        "label": "Pinned sources, signed releases"
       }
     ]
   },
   "stack": {
-    "title": "Tech stack",
+    "title": "Tools of the trade",
     "groups": [
       {
         "title": "Main",
         "items": [
           {
-            "icon": "brand:pcgamingwiki",
+            "icon": "code",
             "label": "C"
           },
           {
@@ -76,24 +80,41 @@
           },
           {
             "icon": "brand:linux",
-            "label": "Posix"
+            "label": "POSIX"
           }
         ]
       },
       {
-        "title": "Tools",
+        "title": "Systems",
         "items": [
           {
             "icon": "brand:git",
             "label": "Git"
           },
           {
-            "icon": "brand:githubactions",
-            "label": "GitHub Actions"
+            "icon": "build",
+            "label": "Build systems"
           },
           {
-            "icon": "brand:docker",
-            "label": "Docker"
+            "icon": "developer_board",
+            "label": "QEMU"
+          }
+        ]
+      },
+      {
+        "title": "Stack",
+        "items": [
+          {
+            "icon": "memory",
+            "label": "musl"
+          },
+          {
+            "icon": "grid_view",
+            "label": "Wayland"
+          },
+          {
+            "icon": "key",
+            "label": "GPG"
           }
         ]
       }
@@ -101,16 +122,32 @@
   },
   "projects": {
     "source": "manual",
-    "repos": [],
+    "repos": [
+      "cig",
+      "hashcheck",
+      "moneroism.github.io",
+      "pool"
+    ],
     "overrides": {
-      "pixel-garden": {
+      "cig": {
         "icon": "brand:linux",
         "shape": "cookie",
-        "text": "A minimalist and reasonably secure GNU/Linux distribution."
+        "text": "A minimal, source-built GNU/Linux distribution with musl, a hardened kernel, signed modules, and audited package sources."
       },
-      "dotfiles": {
-        "text": "A tiny python tool for checking hashes.",
-        "shape": "cookie"
+      "hashcheck": {
+        "icon": "brand:python",
+        "text": "A tiny, dependency-free Python utility for verifying downloaded files with SHA-256.",
+        "shape": "pill"
+      },
+      "moneroism.github.io": {
+        "icon": "language",
+        "text": "A static, privacy-first personal site with no JavaScript, analytics, cookies, or third-party requests.",
+        "shape": "soft"
+      },
+      "pool": {
+        "icon": "inventory",
+        "text": "The signed prebuilt package pool for cig, with package integrity checked against a release key.",
+        "shape": "gem"
       }
     },
     "empty": "No description yet.",
