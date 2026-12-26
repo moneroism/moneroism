@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "moneroism",
-  "seed": "#4285F4",
-  "seedFromAvatar": true,
-  "scheme": "tonalSpot",
+  "seed": "#000000",
+  "seedFromAvatar": false,
+  "scheme": "monochrome",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -137,15 +137,11 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/"
+        "url": "https://t.me/ciglinux"
       },
       {
-        "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "icon": "brand:tiktok",
+        "url": "https://www.tiktok.com/@ciglinux"
       }
     ],
     "variant": "chip",
@@ -157,7 +153,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://example.com",
+        "url": "https://moneroism.github.io",
         "style": "filled"
       },
       {
