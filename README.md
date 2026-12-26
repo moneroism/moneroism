@@ -14,8 +14,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="wave-dark.svg"><img src="wave-light.svg" width="100%" alt=""></picture>
 
-<a href="https://example.com"><picture><source media="(prefers-color-scheme: dark)" srcset="button-1-dark.svg"><img src="button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/moneroism?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="button-2-dark.svg"><img src="button-2-light.svg" width="auto" alt="All repositories"></picture></a>
+<a href="https://moneroism.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="button-1-dark.svg"><img src="button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/moneroism?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="button-2-dark.svg"><img src="button-2-light.svg" width="auto" alt="All repositories"></picture></a>
 
-<a href="https://metawka.github.io/expressive-profile/?from=moneroism"><picture><source media="(prefers-color-scheme: dark)" srcset="credit-dark.svg"><img src="credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+creds: <a href="https://github.com/metawka/expressive-profile">metawka/expressive-profile</a>
 
 </div>
