@@ -71,7 +71,7 @@
         "title": "Main",
         "items": [
           {
-            "icon": "code",
+            "icon": "brand:pcgamingwiki",
             "label": "C"
           },
           {
@@ -92,29 +92,12 @@
             "label": "Git"
           },
           {
-            "icon": "build",
-            "label": "Build systems"
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
           },
           {
-            "icon": "developer_board",
-            "label": "QEMU"
-          }
-        ]
-      },
-      {
-        "title": "Stack",
-        "items": [
-          {
-            "icon": "memory",
-            "label": "musl"
-          },
-          {
-            "icon": "grid_view",
-            "label": "Wayland"
-          },
-          {
-            "icon": "key",
-            "label": "GPG"
+            "icon": "brand:docker",
+            "label": "Docker"
           }
         ]
       }
